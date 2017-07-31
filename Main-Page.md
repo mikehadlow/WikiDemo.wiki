@@ -1,0 +1,1 @@
+![](https://github.com/patobas/docs/blob/master/monitor_stats.gif)
