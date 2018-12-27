@@ -1,1 +1,1 @@
-![survey page](https://d3n8a8pro7vhmx.cloudfront.net/3dna/pages/15845/attachments/original/1522187967/Screen_Shot_2018-03-27_at_2_56_46_PM.png?1522187967)
+https://d3n8a8pro7vhmx.cloudfront.net/3dna/pages/15845/attachments/original/1522187967/Screen_Shot_2018-03-27_at_2_56_46_PM.png?1522187967
