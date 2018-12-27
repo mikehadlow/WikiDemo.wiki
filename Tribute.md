@@ -1,0 +1,1 @@
+https://cdn-30-skcir4i63ajp.netdna-ssl.com/wp-content/uploads/2018/07/tribute.jpg
