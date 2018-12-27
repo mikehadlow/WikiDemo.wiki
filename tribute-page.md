@@ -1,1 +1,1 @@
-![TRIBUTE](Libraries\Pictures)
+https://frontpageafricaonline.com/wp-content/uploads/2017/05/tribute.jpg
