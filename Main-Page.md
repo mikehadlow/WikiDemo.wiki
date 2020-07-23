@@ -1,1 +1,1 @@
-![](https://github.com/patobas/docs/blob/master/monitor_script.gif)
+![](../Docs/master/monitor_script.gif)
